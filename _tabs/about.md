@@ -7,7 +7,7 @@ order: 3
 <h2 class="mb-3">Hello there !</h2>
 <p class="home-about__text">Hello, I'm Sebastian Dascalescu, a games programmer studying at Breda University of Applied Sciences, specializing in engine and tools development. I enjoy building tools that speed up team workflows. My experience spans custom C++ engines, Unreal, and Godot. I love collaborating with teams to achieve shared goals.</p>
 <p class="home-about__text">In my free time, I play games, juggle with fire <span class="inline-fire-gif" role="img" aria-label="fire"></span>, listen to music, and explore small creative projects to learn new skills, both technical and non-technical.</p>
-<h3 class="mb-3"><strong>I'm looking for an internship starting September 2026.</strong></h3>
+<h3 class="mb-3"><strong>I'm looking for an internship starting February 2027.</strong></h3>
 
 ## Skills and Tools
 
