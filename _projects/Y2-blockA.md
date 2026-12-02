@@ -13,7 +13,7 @@ tags:
 engine: Custom C++ engine (OpenGL)
 platform: PC | PS5
 team_size: Solo
-duration: 8 Weeks
+duration: 
 contributions:
   - Particle system with EnTT (ECS)
   - ImGui editor with docking, gizmos and debug tools
@@ -26,7 +26,7 @@ date: 2024-11-01
 ---
 
 <div style="display: flex; justify-content: center; margin: 1.25rem 0;">
-  <video src="/assets/vid/y2a/engine-demo-level.mp4#t=0.1" controls preload="metadata" muted playsinline style="width: min(100%, 900px); border-radius: 6px;"></video>
+  <img src="/assets/vid/y2a/demo.gif" alt="Y2 Block A demo" style="width: min(100%, 900px); border-radius: 6px;">
 </div>
 
 <div class="project-meta" style="margin-bottom: 1rem;">
@@ -34,27 +34,27 @@ date: 2024-11-01
     <span class="category">{{ page.main_category }}</span>
   {% endif %}
   {% if page.engine %}
-    <span><strong>Engine:</strong> {{ page.engine }}</span>
+    <span><strong>Engine: </strong> {{ page.engine }}</span>
   {% endif %}
   {% if page.platform %}
-    <span><strong>Platform:</strong> {{ page.platform }}</span>
+    <span><strong>Platform: </strong> {{ page.platform }}</span>
   {% endif %}
   {% if page.team_size %}
-    <span><strong>Team Size:</strong> {{ page.team_size }}</span>
+    <span><strong>Team Size: </strong> {{ page.team_size }}</span>
   {% endif %}
   {% if page.duration %}
-    <span><strong>Duration:</strong> {{ page.duration }}</span>
+    <span><strong>Duration: </strong> {{ page.duration }}</span>
   {% endif %}
   {% if page.date %}
-    <span><strong>Date:</strong> {{ page.date | date: "%B %Y" }}</span>
+    <span><strong>Date: </strong> {{ page.date | date: "%B %Y" }}</span>
   {% endif %}
 </div>
 
 ## Overview
 
-In this project I worked alone on an engine for 8 weeks. The school gave us a starter engine called Bee, and each week had a deliverable: a particle system, an editor, saving and loading, a resource manager, and a level editor. I wrote each of these systems myself. The engine runs on both PC and PS5, and the demo is a separate project.
+In this project I worked alone on an engine for 8 weeks. The university gave us a starter engine called Bee, and each week had a deliverable: a particle system, an editor, saving and loading, a resource manager, and a level editor. I wrote each of these systems myself. The engine runs on both PC and PS5, and the demo is a separate project.
 
-The video above is the final demo. A particle emitter moves through a city level put together with the level editor, and you can fly around it with the camera.
+The GIF above is the final demo. A particle emitter moves through a city level put together with the level editor, and you can fly around it with the camera.
 
 ## Engine and app
 

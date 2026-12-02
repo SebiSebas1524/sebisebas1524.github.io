@@ -38,19 +38,19 @@ date: 2025-04-08
     <span class="category">{{ page.main_category }}</span>
   {% endif %}
   {% if page.engine %}
-    <span><strong>Engine:</strong> {{ page.engine }}</span>
+    <span><strong>Engine: </strong> {{ page.engine }}</span>
   {% endif %}
   {% if page.platform %}
-    <span><strong>Platform:</strong> {{ page.platform }}</span>
+    <span><strong>Platform: </strong> {{ page.platform }}</span>
   {% endif %}
   {% if page.team_size %}
-    <span><strong>Team Size:</strong> {{ page.team_size }}</span>
+    <span><strong>Team Size: </strong> {{ page.team_size }}</span>
   {% endif %}
   {% if page.duration %}
-    <span><strong>Duration:</strong> {{ page.duration }}</span>
+    <span><strong>Duration: </strong> {{ page.duration }}</span>
   {% endif %}
   {% if page.date %}
-    <span><strong>Date:</strong> {{ page.date | date: "%B %Y" }}</span>
+    <span><strong>Date: </strong> {{ page.date | date: "%B %Y" }}</span>
   {% endif %}
 </div>
 

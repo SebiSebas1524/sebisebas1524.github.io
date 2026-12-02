@@ -1301,6 +1301,12 @@ article .content h3 {
   scroll-margin-top: 7rem;
 }
 
+article .content figure > video {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 #projects-section .project-card,
 #post-list .card-wrapper.card,
 .projects-grid .project-card,
